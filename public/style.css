@@ -1,0 +1,9 @@
+/* style.css */
+body { background: #faf7f2; margin: 0; font-family: Arial; }
+header { background: #8b3d2f; color: white; padding: 24px; text-align: center; }
+.controls { display: flex; gap: 10px; justify-content: center; margin: 20px; }
+.output { background: white; padding: 20px; max-width: 900px; margin: auto; border-radius: 10px; }
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px,1fr)); gap: 12px; }
+.item { padding: 12px; border: 1px solid #ddd; border-radius: 8px; background: #fffaf7; }
+.badge { margin-left: 8px; padding: 3px 6px; border-radius: 6px; font-size: 12px; background: #78b46a; color: white; }
+.badge.nonveg { background: #c84b3a; }
